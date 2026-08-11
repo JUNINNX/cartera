@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reportes — Sistema de Cartera</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout" id="app">
+    <div class="main">
+      <header class="topbar">
+        <h1>Reportes de pagos</h1>
+      </header>
+      <div class="content">
+        <div class="panel">
+          <div class="panel__header">
+            <h2>Filtros</h2>
+          </div>
+          <div style="padding: 16px 20px;">
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="f-cliente-id">ID Cliente</label>
+                <input id="f-cliente-id" type="number" min="1" />
+              </div>
+              <div class="form-field">
+                <label for="f-usuario-id">ID Usuario</label>
+                <input id="f-usuario-id" type="number" min="1" />
+              </div>
+              <div class="form-field">
+                <label for="f-fecha-desde">Fecha desde</label>
+                <input id="f-fecha-desde" type="date" />
+              </div>
+              <div class="form-field">
+                <label for="f-fecha-hasta">Fecha hasta</label>
+                <input id="f-fecha-hasta" type="date" />
+              </div>
+              <div class="form-field">
+                <label for="f-estado">Estado</label>
+                <select id="f-estado">
+                  <option value="">Todos</option>
+                  <option value="REGISTRADO">Registrado</option>
+                  <option value="ANULADO">Anulado</option>
+                </select>
+              </div>
+            </div>
+            <div style="display: flex; gap: 8px; margin-top: 6px;">
+              <button class="btn-primary" id="btn-filtrar">Filtrar</button>
+              <button class="btn-secondary" id="btn-excel">Descargar Excel</button>
+              <button class="btn-secondary" id="btn-pdf">Descargar PDF</button>
+            </div>
+          </div>
+        </div>
+
+        <div style="height: 20px;"></div>
+
+        <div class="panel">
+          <div class="panel__header">
+            <h2>Resultados</h2>
+            <span id="resumen" class="text-muted"></span>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Fecha</th>
+                <th>Cliente</th>
+                <th>Documento</th>
+                <th>Cuota #</th>
+                <th>Valor</th>
+                <th>Método</th>
+                <th>Estado</th>
+                <th>Usuario</th>
+              </tr>
+            </thead>
+            <tbody id="tabla-reporte">
+              <tr><td colspan="8" class="empty-state">Usa los filtros y presiona "Filtrar"</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/reportes.js"></script>
+</body>
+</html>

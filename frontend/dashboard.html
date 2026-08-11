@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — Sistema de Cartera</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout" id="app">
+    <div class="main">
+      <header class="topbar">
+        <h1>Dashboard</h1>
+      </header>
+      <div class="content">
+        <div class="cards-grid" id="cards-grid">
+          <div class="empty-state">Cargando...</div>
+        </div>
+
+        <div class="panel">
+          <div class="panel__header">
+            <h2>Próximos vencimientos</h2>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Cliente</th>
+                <th>Cuota #</th>
+                <th>Vencimiento</th>
+                <th>Valor</th>
+                <th>Saldo</th>
+              </tr>
+            </thead>
+            <tbody id="tabla-vencimientos">
+              <tr><td colspan="5" class="empty-state">Cargando...</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

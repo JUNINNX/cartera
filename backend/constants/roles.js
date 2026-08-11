@@ -1,0 +1,7 @@
+const ROLES = Object.freeze({
+  ADMINISTRADOR: 'ADMINISTRADOR',
+  CONTABILIDAD: 'CONTABILIDAD',
+  CONSULTA: 'CONSULTA'
+});
+
+module.exports = { ROLES };

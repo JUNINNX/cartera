@@ -1,0 +1,14 @@
+const ESTADOS_PAGO = Object.freeze({
+  REGISTRADO: 'REGISTRADO',
+  ANULADO: 'ANULADO'
+});
+
+const METODOS_PAGO = Object.freeze({
+  EFECTIVO: 'EFECTIVO',
+  TRANSFERENCIA: 'TRANSFERENCIA',
+  TARJETA: 'TARJETA',
+  CHEQUE: 'CHEQUE',
+  OTRO: 'OTRO'
+});
+
+module.exports = { ESTADOS_PAGO, METODOS_PAGO };

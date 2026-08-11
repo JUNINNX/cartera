@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pagos — Sistema de Cartera</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-layout" id="app">
+    <div class="main">
+      <header class="topbar">
+        <h1>Pagos</h1>
+        <button class="btn-primary hidden" id="btn-nuevo">+ Registrar pago</button>
+      </header>
+      <div class="content">
+        <div class="panel">
+          <div class="panel__header">
+            <h2>Listado</h2>
+            <div class="filters">
+              <select id="filtro-estado" style="width: 150px;">
+                <option value="">Todos los estados</option>
+                <option value="REGISTRADO">Registrado</option>
+                <option value="ANULADO">Anulado</option>
+              </select>
+              <input type="date" id="filtro-fecha-desde" />
+              <input type="date" id="filtro-fecha-hasta" />
+            </div>
+          </div>
+          <table>
+            <thead>
+              <tr>
+                <th>Fecha</th>
+                <th>Cliente</th>
+                <th>Cuota #</th>
+                <th>Valor</th>
+                <th>Método</th>
+                <th>Estado</th>
+                <th>Acciones</th>
+              </tr>
+            </thead>
+            <tbody id="tabla-pagos">
+              <tr><td colspan="7" class="empty-state">Cargando...</td></tr>
+            </tbody>
+          </table>
+          <div class="pagination" id="paginacion"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/api.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/layout.js"></script>
+  <script src="js/pagination.js"></script>
+  <script src="js/pagos.js"></script>
+</body>
+</html>
